@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meme Generator</title>
+</head>
+<body>
+
+    <h1>Meme Generator</h1>
+
+    <form method="POST" action="/generiraj" enctype="multipart/form-data">
+
+        <label>Izberi sliko:</label>
+        <input type="file" name="slika" accept="image/*" required>
+
+        <br><br>
+
+        <label>Zgornje besedilo:</label>
+        <input type="text" name="zgornji_tekst">
+
+        <br><br>
+
+        <label>Spodnje besedilo:</label>
+        <input type="text" name="spodnji_tekst">
+
+        <br><br>
+
+        <button type="submit">Ustvari meme</button>
+
+    </form>
+
+</body>
+</html>
