@@ -16,3 +16,9 @@ Zagon s pomočjo Dockerja:
 2.) Nato zaženemo kontejner:   docker run --name meme-generator -p 5000:5000 meme-generator
 3.) Aplikacija je nato dostopna v brskalniku na naslovu:   http://localhost:5000
 4.) Ustavitev aplikacije:   docker stop meme-generator
+
+
+
+## Continuous Integration
+
+Docker image is automatically built using GitHub Actions on every push to main.
